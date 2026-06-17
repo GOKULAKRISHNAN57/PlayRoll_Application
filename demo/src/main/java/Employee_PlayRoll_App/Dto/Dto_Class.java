@@ -1,14 +1,14 @@
 package Employee_PlayRoll_App.Dto;
 
 public class Dto_Class {
-    public static class EmployeePayrollDTO {
+
         private String name;
         private double salary;
 
-        public EmployeePayrollDTO() {
+        public Dto_Class() {
         }
 
-        public EmployeePayrollDTO(String name, double salary) {
+        public Dto_Class(String name, double salary) {
             this.name = name;
             this.salary = salary;
         }
@@ -28,5 +28,5 @@ public class Dto_Class {
         public void setSalary(double salary) {
             this.salary = salary;
         }
-    }
+
 }

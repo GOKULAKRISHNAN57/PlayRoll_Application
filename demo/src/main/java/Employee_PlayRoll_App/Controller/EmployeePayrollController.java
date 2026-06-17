@@ -13,13 +13,13 @@ public class EmployeePayrollController {
     }
 
     @PostMapping
-    public String addEmployee(@RequestBody Dto_Class.EmployeePayrollDTO dto) {
+    public String addEmployee(@RequestBody Dto_Class dto) {
         return "Added Employee : " + dto.getName() +
                 " Salary : " + dto.getSalary();
     }
 
     @PutMapping
-    public String updateEmployee(@RequestBody Dto_Class.EmployeePayrollDTO dto) {
+    public String updateEmployee(@RequestBody Dto_Class dto) {
         return "Updated Employee : " + dto.getName() +
                 " Salary : " + dto.getSalary();
     }
