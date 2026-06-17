@@ -1,6 +1,6 @@
 package Employee_PlayRoll_App.Controller;
 
-import Employee_PlayRoll_App.Dto_Class;
+import Employee_PlayRoll_App.Dto.Dto_Class;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

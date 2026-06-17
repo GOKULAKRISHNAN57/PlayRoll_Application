@@ -1,4 +1,4 @@
-package Employee_PlayRoll_App;
+package Employee_PlayRoll_App.Dto;
 
 public class Dto_Class {
     public static class EmployeePayrollDTO {
